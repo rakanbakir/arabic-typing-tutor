@@ -1,0 +1,32 @@
+{
+  "lesson_1": {
+    "name": "Basic Arabic Letters",
+    "description": "Learn the basic Arabic letters",
+    "text": "ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي"
+  },
+  "lesson_2": {
+    "name": "Simple Words",
+    "description": "Practice simple Arabic words",
+    "text": "مرحبا كيف حالك اسمي أحمد أدرس اللغة العربية"
+  },
+  "lesson_3": {
+    "name": "Arabic Numbers",
+    "description": "Practice Arabic numerals",
+    "text": "١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ٠"
+  },
+  "lesson_4": {
+    "name": "Common Phrases",
+    "description": "Learn common Arabic phrases",
+    "text": "السلام عليكم كيف حالك شكرا لك مع السلامة"
+  },
+  "lesson_5": {
+    "name": "Arabic Diacritics",
+    "description": "Practice Arabic letters with diacritics",
+    "text": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "lesson_6": {
+    "name": "Advanced Text",
+    "description": "Practice with longer Arabic text",
+    "text": "العلم نور والجهل ظلام والصبر مفتاح الفرج والعمل عبادة"
+  }
+}
